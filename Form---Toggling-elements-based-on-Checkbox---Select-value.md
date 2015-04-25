@@ -4,7 +4,7 @@ Basically you'd want to add a class to all the Elements you want to toggle; eg. 
 
 Here are a few examples:
 
-## Toggle a single input based on the state of a radio-button ([source](https://github.com/SjonHortensius/pfsense/blob/bootstrap/usr/local/www/system_advanced_admin.php#L278))
+### Toggle a single input based on the state of a radio-button ([source](https://github.com/SjonHortensius/pfsense/blob/bootstrap/usr/local/www/system_advanced_admin.php#L278))
 
 ```php
 $group->add(new Form_Checkbox(
@@ -25,7 +25,7 @@ $group->add($input = new Form_Checkbox(
 
 $section->add($group);
 
-# This input automatically gets the id=ssl-certificate, so no addClass is necessary
+### This input automatically gets the id=ssl-certificate, so no addClass is necessary
 $section->addInput($input = new Form_Select(
 	'ssl-certificate',
 	'SSL Certificate',
@@ -38,7 +38,7 @@ if ($pconfig['webguiproto'] == 'http')
 
 ```
 
-## Toggle a Group of Inputs based on a Checkbox ([source](https://github.com/SjonHortensius/pfsense/blob/bootstrap/usr/local/www/system_gateways_edit.php#L661))
+### Toggle a Group of Inputs based on a Checkbox ([source](https://github.com/SjonHortensius/pfsense/blob/bootstrap/usr/local/www/system_gateways_edit.php#L661))
 
 ```php
 $section->addInput(new Form_Checkbox(
@@ -68,7 +68,7 @@ $section->add($group);
 
 We have customized this setup to allow toggling based on the value of a Select as well, we use the same setup but for the trigger we the special ```->toggles(null)```. The target is determined by looking for Elements with the class '.toggle-$OPTION_VALUE'.
 
-# Show a certain Section based on the value of a Select ([source](https://github.com/SjonHortensius/pfsense/blob/bootstrap/usr/local/www/firewall_aliases_edit.php#L584))
+### Show a certain Section based on the value of a Select ([source](https://github.com/SjonHortensius/pfsense/blob/bootstrap/usr/local/www/firewall_aliases_edit.php#L584))
 
 ```php
 $section->addInput(new Form_Select(
